@@ -9,6 +9,7 @@ scope and signing decisions; a source repository cannot confer authorization.
 
 ## Reference baseline (reviewed 17 Dec 2026)
 
+- [NIST SP 800-18 Rev 2 (final June 30, 2026)](https://csrc.nist.gov/pubs/sp/800/18/r2/final): interconnected security, privacy and C-SCRM plans; see [SSP](SSP.md), [privacy plan](PRIVACY_PLAN.md) and [C-SCRM plan](CSCRM_PLAN.md).
 - [NIST SP 800-37 Rev 2 RMF](https://csrc.nist.gov/pubs/sp/800/37/r2/final).
 - [SP 800-53 / 53A Release 5.2.0 announcement](https://csrc.nist.gov/News/2025/nist-releases-revision-to-sp-800-53-controls).
 - [DoDI 8510.01 (2022)](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/851001p.pdf).
