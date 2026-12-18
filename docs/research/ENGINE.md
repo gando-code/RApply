@@ -21,3 +21,8 @@ formal proofs, independently implemented protocol clients, representative skills
 actual API adapter authorization, independent fairness/accessibility validation, controlled
 causal evaluation. HRL 2 overall, selected mechanism HRL 3, TRL 2 overall; do not
 advance until independently validated evidence is available.
+
+### Dated research iterations
+
+- [2026-12-18: bounded allocation ambiguity envelope](daily/2026-12-18.md) —
+  independent synthetic oracle, research sources and limitations; no action/API integration.
