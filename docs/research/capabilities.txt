@@ -1,0 +1,69 @@
+1|Universal Easy Apply API|Translate authorized application objects into supported ATS payloads|Round-trip fixture preserves all required fields; unsupported fields surface errors.
+1|Sovereign Career Passport|Individual-controlled portable career record|Export/import without loss; correction and deletion paths verified.
+1|Reciprocal Opportunity Matching|Separately evaluate requirements and candidate preferences|Hard conflicts never hidden by high aggregate fit.
+1|Verified Capability Graph|Connect skills to provenance and work evidence|Every verified assertion links to a valid issuer and claim.
+1|Intelligent Employer Passport|Record verified employer identity and opportunity details|Expired or impersonated records flagged in labeled fixtures.
+1|Agent-to-Agent Discovery|Discover independent consented provider endpoints|Two agents discover compatible services without shared database.
+1|Semantic Skill Translation|Map skills across taxonomies and languages|Human-reviewed mappings distinguish equivalence from similarity.
+1|Dynamic Application Compiler|Generate employer-compatible truthful applications|No unsupported factual claims in 100 adversarial fixtures.
+1|Consent and Delegation Engine|Scope and revoke actionable permissions|Unauthorized actor, recipient, scope and expiration blocked.
+1|Mutual-Interest Handshake|Exchange preliminary consent before full disclosure|No full identity release without appropriate scope.
+1|Opportunity Validity Verification|Check listing freshness, duplication and provenance|Known closed jobs never treated as active.
+1|Adaptive Skills-Gap Simulator|Identify attainable learning pathways|Independent reviewer confirms gap and training relevance.
+1|Counterfactual Role Designer|Suggest alternate duties, schedule or training|Proposals preserve essential job functions and require review.
+1|Compensation Alignment Engine|Compare authorized pay and working conditions|Hard pay floor conflicts flagged without disclosure beyond consent.
+1|Privacy-Preserving Discovery|Reduce cross-party information exposure|Measure disclosed fields and query linkage leakage.
+1|Accessible Interview Coordination|Coordinate candidate-chosen interview formats|Accessible alternate path available; accommodation excluded from ranking.
+1|Anti-Ghosting Receipt System|Track acknowledgement, state and closure|No false final-state acknowledgement when receiver is uncertain.
+1|Regenerative Career Navigator|Offer voluntary development and alternate paths|Training offers relevant, opt-in and transparent cost.
+1|Federated Labor-Market Intelligence|Aggregate authorized labor signals|Small-cell leakage and bias audited before release.
+1|Opportunity Co-Creation Engine|Propose new roles and collaborations from unmet needs|Human reviewers confirm resource-backed feasibility.
+2|Sovereign Capability Genome (SCG)|Time-aware graph of evidence and professional capabilities|Claim version, correction and expiration preserved.
+2|Reciprocal Opportunity Contract Synthesis (ROCS)|Compile mutually negotiable structured terms|No binding change without assent to exact versions.
+2|Privacy-Preserving Opportunity Rendezvous (PPOR)|Minimize exchange via local matching or selective disclosure|Compare leakage, latency and recall against baseline.
+2|Counterfactual Opportunity Genesis Engine (COGE)|Evaluate alternate job design and training|Reject unsupported resource assumptions and unviable roles.
+2|Evidence-Carrying Agent Actions (ECAA)|Bind action to mandate, payload and recipient|Tampered payload, expired or revoked grant denied.
+2|Multidimensional Reciprocal Fit Engine (MRFE)|Retain separate qualification, preference and uncertainty measures|Unknown essential evidence triggers clarification not rejection.
+2|Congestion-Aware Opportunity Clearing Network (COCN)|Coordinate voluntary introductions against capacity|No double capacity allocation; monitor preference trade-offs.
+2|Reality-Grounded Employer Intelligence (RGEI)|Verify identity, active requisition and asserted benefits|Distinguish signed claims from independently confirmed facts.
+2|Regenerative Capability Development Network (RCDN)|Link capability gaps to voluntary learning and funded support|No forced training, hidden fees or unpaid productive work.
+2|Federated Workforce Foresight Engine (FWFE)|Forecast aggregate labor demand across institutions|Temporal holdout beats simple forecast before use.
+2|Adversarial Employment Firewall (AEF)|Treat listings and agent messages as untrusted inputs|Prompt injection cannot grant execution privileges.
+2|Self-Improving Public-Benefit Observatory (SIPBO)|Measure actual outcomes and safety incidents|Missing outcomes and uncertainty reported, no hidden group harms.
+3|Universal Opportunity DNS (UO-DNS)|Discover provider manifests at well-known HTTPS locations|Untrusted manifest never grants access; interoperability tests.
+3|Portable Intent Capsules (PIC)|Bind purpose-specific mandates to recipients and actions|Mutation of recipient, amount or scope invalidates mandate.
+3|Proof-Carrying Opportunity Packets (PCOP)|Version job claims and attach provenance|Stale job revision cannot silently authorize a submission.
+3|Autonomous Clarification Mesh (ACM)|Exchange structured questions across agents|No invented answers; sensitive answers require authorization.
+3|Global Reciprocal Opportunity Optimizer (GROO)|Optimize voluntary capacity-constrained introductions|Compare greedy, max-flow and choice-respecting alternatives.
+3|Self-Reconciling Employment Transactions (SRET)|Persist transaction state and handle unknown receipts|Timeout without idempotency must not trigger blind retry.
+3|Semantic Evidence Reconciliation (SER)|Resolve conflicting or related claims with provenance|Conflict remains visible until verified resolution.
+3|Opportunity Quality Assurance Network (OQAN)|Measure freshness, disclosure and responsiveness|False verification rate measured against labeled listings.
+3|Privacy-Budgeted Discovery Engine (PBDE)|Stage disclosures and bound repeated queries|Assess linkability, reconstruction and access logs.
+3|Counterfactual Workforce Formation Engine (CWFE)|Identify complementary talent and funded new roles|No fictitious requisitions or resource-free commitments.
+3|Opportunity Mobility and Continuity Mesh (OMCM)|Portable transitions during career changes|Export and import across independent providers.
+3|Adaptive Knowledge-to-Employment Compiler (AKEC)|Translate occupational needs into attainable learning|Training leads to relevant evidence, not guaranteed hire.
+3|Model-Independent Execution Constitution (MIEC)|Enforce policy outside language models|Malicious model response cannot bypass reference monitor.
+3|Federated Public-Benefit Learning (FPBL)|Share authorized aggregate evidence across participants|Privacy and subgroup utility audited on consented datasets.
+3|Institutional Conformance and Evolution Fabric (ICEF)|Publish version negotiation and provider tests|Independent implementations pass the same fixture suite.
+4|Poly-Sovereign Covenant Capsules (PSCC)|Portable human-readable and executable agreement packet|Canonical digest and version independently verified.
+4|Evidence-Carrying Obligations (ECO)|Bind obligation triggers to actual supporting evidence|Stale, wrong-subject or disputed evidence cannot trigger action.
+4|Counterfactual Covenant Synthesis (CCS)|Generate nonbinding alternative terms|No alternative becomes binding without valid assent.
+4|Regenerative Obligation Graphs (ROG)|Link voluntary funded development commitments|Obligations trace to real capacity and participant approval.
+4|Revocable Agent Mandate Envelopes (RAME)|Bound delegation and expiry of agent actions|Revocation before local authorization blocks action.
+4|Compensating Covenant Recovery (CCR)|Coordinate authorized remedies after partial failure|Cannot claim reversal of irreversible disclosure or delivery.
+4|Multi-Source Evidence Consensus (MSEC)|Evaluate independent sources and contradictions|Copied evidence not counted as independent confirmation.
+4|Jurisdiction-Aware Covenant Compilation (JACC)|Apply counsel-reviewed jurisdictional policies|Conflicting or missing rule triggers human review.
+4|Privacy-Preserving Covenant Execution (PPCE)|Disclose only required credential predicates|Test leakage and verifier compatibility before production.
+4|Fair-Benefit Covenant Optimization (FBCO)|Present mutually acceptable trade-offs|No hard constraint or voluntary consent overridden for utility.
+4|Independent Human Remedy Network (IHRN)|Route corrections, disputes and external remedies|No automated waiver of legal rights or earned compensation.
+4|Covenant Evolution and Public-Benefit Observatory (CEPO)|Evaluate longitudinal results and propose versioned changes|No silent modification of active commitments.
+5|Compositional Covenant Compiler (C3)|Validate interface assumptions and guarantees|Incompatible connected obligations fail composition.
+5|Proof-Carrying Execution Envelopes (PCEE)|Bind action, policy, evidence and resource receipt|Replay, altered payload and wrong recipient blocked.
+5|Atomic Rights and Resource Guard (ARRG)|Recheck authority and reserve local capacity atomically|Concurrent allocations cannot exceed authorized local budget.
+5|Attenuating Multi-Agent Sovereignty (AMAS)|Child grants can only narrow scope, expiry and resource bounds|Unauthorized action, recipient, longer expiry or higher limit blocked.
+5|Transparent Covenant Receipts (TCR)|Produce signed versioned action and evaluation receipts|Tampering and conflicting receipt challenges surfaced.
+5|Counterfactual Rights-Preserving Evolution (CRPE)|Simulate changes without overriding rights or assent|Material revision requires new authorization.
+5|Regenerative Resource Reservation Network (RRRN)|Coordinate real funded training and mentorship capacity|No unfunded promises or double reservation.
+5|Counterfactual Public-Benefit Accounting (CPBA)|Evaluate causal outcomes against credible baselines|Missing outcomes and market interference sensitivity published.
+5|Failure-Tolerant Autonomous Remedy Mesh (FARM)|Reconcile cross-party failure and propose authorized compensation|Irreversible or uncertain effects escalated, not falsely undone.
+5|Self-Falsifying Covenant Assurance (SFCA)|Gate release on independent policy and adversarial tests|Critical invariant regression blocks release.

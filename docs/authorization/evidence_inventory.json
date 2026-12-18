@@ -1,0 +1,10 @@
+{
+  "format": "rapply-internal-evidence-inventory-v1",
+  "not_oscal": true,
+  "authorization_status": "NOT_AUTHORIZED",
+  "system_scope": "synthetic local research",
+  "controls": "control_crosswalk.csv",
+  "poam": "POAM.csv",
+  "evidence": ["../../evidence/latest-synthetic.json", "../../evidence/bandit.json", "../../evidence/verification.md"],
+  "next": "Sponsor-approved categorization, tailored baseline and independently assessed OSCAL export"
+}

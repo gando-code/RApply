@@ -1,0 +1,24 @@
+control,status,local_evidence,gap
+AC-3,PARTIAL,ledger scope checks,actual identity and remote reference monitor
+AC-6,PARTIAL,delegate limits fixture,real roles separation and administration
+AC-4,PARTIAL,minimal disclosure allowlist,data classification and nested policy
+IA-2,NOT_IMPLEMENTED,none,enterprise identity
+IA-5,NOT_IMPLEMENTED,none,secret key lifecycle
+AU-2,PARTIAL,local event chain,approved event selection and logging
+AU-9,PARTIAL,hash integrity fixture,protected independent immutable log
+CA-2,NOT_IMPLEMENTED,draft SAP,independent assessment
+CA-5,PARTIAL,draft POAM,approved tracking and owners
+CA-6,NOT_IMPLEMENTED,authorization checklist,AO decision
+CA-7,PARTIAL,scheduled CI proposal,operational monitoring
+CM-2,PARTIAL,source configuration,approved baseline and inventory
+CM-3,PARTIAL,git and CI configuration,review controls and approvals
+CP-2,NOT_IMPLEMENTED,none,contingency plan
+CP-10,PARTIAL,unknown receipt fixture,recovery exercise
+IR-4,NOT_IMPLEMENTED,SECURITY.md draft,SOC and incident handling
+RA-3,PARTIAL,portfolio FMEA,approved risk analysis
+RA-5,PARTIAL,Bandit report,dependency and infra scanning review
+SA-11,PARTIAL,unit tests,independent security assessment
+SC-13,NOT_IMPLEMENTED,none,approved cryptography
+SI-2,PARTIAL,CI proposals,patch SLA and vulnerability triage
+SI-10,PARTIAL,negative fixture,complete input validation
+SR-3,PARTIAL,dependency config,SCRM plan and vendor assessment

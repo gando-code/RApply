@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic covenant proposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "revision", "status", "parties", "terms", "human_approval_required"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "status": {"const": "nonbinding_draft"},
+    "parties": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "terms": {"type": "object"},
+    "human_approval_required": {"const": true}
+  }
+}

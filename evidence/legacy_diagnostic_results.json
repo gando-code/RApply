@@ -1,0 +1,24 @@
+{
+  "concurrent": {
+    "cached": {
+      "schedules": 30,
+      "unsafe": 18,
+      "overspend": 12,
+      "post_revocation": 14
+    },
+    "atomic": {
+      "schedules": 30,
+      "unsafe": 0,
+      "overspend": 0,
+      "post_revocation": 0
+    }
+  },
+  "delegation": [
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "limits": "Sequential enumerated model of event interleavings; no database, cryptography, network, external effects or field validation."
+}

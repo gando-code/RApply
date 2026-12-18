@@ -1,0 +1,23 @@
+# Falsifiable computational engine
+
+Instead of speculative RQRF/MHE/NMQC terminology, RApply uses the following
+implementable research tracks. No consciousness, octonionic, quantum or oracle
+mechanism is necessary for verifiable employment coordination.
+
+| Track | Mechanism | Status |
+|---|---|---|
+| Temporal evidentiary graph | Claim, issuer, subject, validity and explicit confidence, canonical local projection | limited dataclass fixtures |
+| Reciprocal constrained opportunity synthesis | Separate evidence, current role, pay and work mode; abstain when missing | deterministic prototype |
+| Cooperative allocation | exact bounded enumeration for <=18 consented edges; future min-cost flow/CP-SAT and preference fairness | small synthetic prototype |
+| Compositional covenant verification | set contracts, version binding, fail closed; future TLA+/SMT assume-guarantee proof | local proxy |
+| Transactional authorization | SQLite immediate write transaction, lineage, revocation, aggregate ancestor cap, stable key | synthetic local reference |
+| Human remedy and unknown state | no blind retry; fixture receipt checks; future real signature and reconciliation | partial state model |
+| Regenerative capability paths | funded opt-in relevant training filters; missing-outcome bounds | bounded proxy |
+| Privacy and provenance | allowlist disclosure, local hashes; future VC/OpenID4VP, selective disclosure and SCITT | partial; no crypto proof |
+
+Each of the 69 rows has an associated scenario in rapply/experiments.py. Reused
+scenarios are deliberate; these do not verify full capabilities. Future expansion:
+formal proofs, independently implemented protocol clients, representative skills data,
+actual API adapter authorization, independent fairness/accessibility validation, controlled
+causal evaluation. HRL 2 overall, selected mechanism HRL 3, TRL 2 overall; do not
+advance until independently validated evidence is available.

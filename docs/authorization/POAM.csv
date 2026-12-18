@@ -1,0 +1,13 @@
+id,control_family,finding,status,owner,target_gate,verification
+P01,AC/IA,No real identities or authenticated mandate signatures,OPEN,TBD,Before IATT candidate,Independent token and issuer tests
+P02,SC,No encryption-at-rest or FIPS-approved crypto boundary,OPEN,TBD,Before sensitive data,Key lifecycle and module verification
+P03,AU,Local hash chain alone does not prevent privileged rewriting,OPEN,TBD,Before IATT candidate,Protected independent audit storage
+P04,AC,External revocation and receiver status not guaranteed,OPEN,TBD,Before live adapter,Receiver sandbox reconciliation and race test
+P05,RA/SA/SI,Dependency review independent scans and supply-chain evidence pending,OPEN,TBD,Every release,SBOM vulnerability triage provenance
+P06,CP/IR,No production recovery or incident response staffing,OPEN,TBD,Before ATO,Tabletop and recovery exercise
+P07,PL/CA,No approved categorization baseline or independent assessor,OPEN,TBD,Before authorization decision,AO-approved SSP SAP SAR
+P08,PM/PT,Employment privacy accessibility and bias audit pending,OPEN,TBD,Before any live hiring evaluation,Independent representative validation
+P09,CA,No approved DevSecOps reference design or active cyber defense,OPEN,TBD,Before cATO consideration,AO confirms all cATO criteria
+P10,CM,Repository branch and secret policies not assessed,OPEN,TBD,Before release requiring assurance,Admin review and enforcement evidence
+P11,SC/AC,API is unauthenticated loopback demonstration only,OPEN,TBD,Before any network exposure,Threat model and authenticated integration
+P12,SI,Adversarial prompt injection and actual evidence truth not verified,OPEN,TBD,Before external agent use,Independent attack fixture and issuer review
