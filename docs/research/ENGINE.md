@@ -26,3 +26,6 @@ advance until independently validated evidence is available.
 
 - [2026-12-18: bounded allocation ambiguity envelope](daily/2026-12-18.md) —
   independent synthetic oracle, research sources and limitations; no action/API integration.
+- [2026-12-19: common-optimum utility sensitivity envelope](daily/2026-12-19.md) —
+  exact bounded intersection of whole allocation optima across explicit fictional scenarios,
+  including counterexamples; not stability, welfare or action authorization.
