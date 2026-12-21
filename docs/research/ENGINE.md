@@ -29,3 +29,7 @@ advance until independently validated evidence is available.
 - [2026-12-19: common-optimum utility sensitivity envelope](daily/2026-12-19.md) —
   exact bounded intersection of whole allocation optima across explicit fictional scenarios,
   including counterexamples; not stability, welfare or action authorization.
+- [2026-12-20: three-clock service freshness diagnostic](daily/2026-12-20.md) —
+  normalized synthetic metadata only; no source trust or service eligibility determination.
+- [2026-12-21: ordinal blocking-pair audit](daily/2026-12-21.md) —
+  independent finite witnesses for weak, strong and super stability; no decision or action.
