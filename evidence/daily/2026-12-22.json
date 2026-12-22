@@ -1,0 +1,592 @@
+{
+  "status": "synthetic_only",
+  "distinct_mechanism_scenarios": 28,
+  "passed_scenarios": 28,
+  "scenarios": {
+    "roundtrip": true,
+    "good_match": true,
+    "unknown_evidence": true,
+    "evidence_expired": true,
+    "wrong_subject": true,
+    "issuer_untrusted": true,
+    "pay_floor": true,
+    "remote": true,
+    "closed": true,
+    "capacity": true,
+    "privacy": true,
+    "learning": true,
+    "unfunded": true,
+    "composition": true,
+    "digest_change": true,
+    "missing_outcomes": true,
+    "scope": true,
+    "expiry": true,
+    "revoke": true,
+    "stale": true,
+    "idempotency": true,
+    "delegation": true,
+    "ancestry": true,
+    "concurrency": true,
+    "receipt": true,
+    "unknown": true,
+    "audit": true,
+    "negative": true
+  },
+  "capability_count": 69,
+  "capabilities": [
+    {
+      "id": "NX-001",
+      "name": "Universal Easy Apply API",
+      "proxy": "idempotency",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Round-trip fixture preserves all required fields; unsupported fields surface errors."
+    },
+    {
+      "id": "NX-002",
+      "name": "Sovereign Career Passport",
+      "proxy": "roundtrip",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Export/import without loss; correction and deletion paths verified."
+    },
+    {
+      "id": "NX-003",
+      "name": "Reciprocal Opportunity Matching",
+      "proxy": "good_match",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Hard conflicts never hidden by high aggregate fit."
+    },
+    {
+      "id": "NX-004",
+      "name": "Verified Capability Graph",
+      "proxy": "wrong_subject",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Every verified assertion links to a valid issuer and claim."
+    },
+    {
+      "id": "NX-005",
+      "name": "Intelligent Employer Passport",
+      "proxy": "closed",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Expired or impersonated records flagged in labeled fixtures."
+    },
+    {
+      "id": "NX-006",
+      "name": "Agent-to-Agent Discovery",
+      "proxy": "scope",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Two agents discover compatible services without shared database."
+    },
+    {
+      "id": "NX-007",
+      "name": "Semantic Skill Translation",
+      "proxy": "unknown_evidence",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Human-reviewed mappings distinguish equivalence from similarity."
+    },
+    {
+      "id": "NX-008",
+      "name": "Dynamic Application Compiler",
+      "proxy": "digest_change",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No unsupported factual claims in 100 adversarial fixtures."
+    },
+    {
+      "id": "NX-009",
+      "name": "Consent and Delegation Engine",
+      "proxy": "delegation",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Unauthorized actor, recipient, scope and expiration blocked."
+    },
+    {
+      "id": "NX-010",
+      "name": "Mutual-Interest Handshake",
+      "proxy": "privacy",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No full identity release without appropriate scope."
+    },
+    {
+      "id": "NX-011",
+      "name": "Opportunity Validity Verification",
+      "proxy": "closed",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Known closed jobs never treated as active."
+    },
+    {
+      "id": "NX-012",
+      "name": "Adaptive Skills-Gap Simulator",
+      "proxy": "learning",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Independent reviewer confirms gap and training relevance."
+    },
+    {
+      "id": "NX-013",
+      "name": "Counterfactual Role Designer",
+      "proxy": "composition",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Proposals preserve essential job functions and require review."
+    },
+    {
+      "id": "NX-014",
+      "name": "Compensation Alignment Engine",
+      "proxy": "pay_floor",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Hard pay floor conflicts flagged without disclosure beyond consent."
+    },
+    {
+      "id": "NX-015",
+      "name": "Privacy-Preserving Discovery",
+      "proxy": "privacy",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Measure disclosed fields and query linkage leakage."
+    },
+    {
+      "id": "NX-016",
+      "name": "Accessible Interview Coordination",
+      "proxy": "remote",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Accessible alternate path available; accommodation excluded from ranking."
+    },
+    {
+      "id": "NX-017",
+      "name": "Anti-Ghosting Receipt System",
+      "proxy": "unknown",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No false final-state acknowledgement when receiver is uncertain."
+    },
+    {
+      "id": "NX-018",
+      "name": "Regenerative Career Navigator",
+      "proxy": "learning",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Training offers relevant, opt-in and transparent cost."
+    },
+    {
+      "id": "NX-019",
+      "name": "Federated Labor-Market Intelligence",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Small-cell leakage and bias audited before release."
+    },
+    {
+      "id": "NX-020",
+      "name": "Opportunity Co-Creation Engine",
+      "proxy": "unfunded",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Human reviewers confirm resource-backed feasibility."
+    },
+    {
+      "id": "NX-021",
+      "name": "Sovereign Capability Genome (SCG)",
+      "proxy": "evidence_expired",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Claim version, correction and expiration preserved."
+    },
+    {
+      "id": "NX-022",
+      "name": "Reciprocal Opportunity Contract Synthesis (ROCS)",
+      "proxy": "stale",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No binding change without assent to exact versions."
+    },
+    {
+      "id": "NX-023",
+      "name": "Privacy-Preserving Opportunity Rendezvous (PPOR)",
+      "proxy": "privacy",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Compare leakage, latency and recall against baseline."
+    },
+    {
+      "id": "NX-024",
+      "name": "Counterfactual Opportunity Genesis Engine (COGE)",
+      "proxy": "composition",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Reject unsupported resource assumptions and unviable roles."
+    },
+    {
+      "id": "NX-025",
+      "name": "Evidence-Carrying Agent Actions (ECAA)",
+      "proxy": "scope",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Tampered payload, expired or revoked grant denied."
+    },
+    {
+      "id": "NX-026",
+      "name": "Multidimensional Reciprocal Fit Engine (MRFE)",
+      "proxy": "unknown_evidence",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Unknown essential evidence triggers clarification not rejection."
+    },
+    {
+      "id": "NX-027",
+      "name": "Congestion-Aware Opportunity Clearing Network (COCN)",
+      "proxy": "capacity",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No double capacity allocation; monitor preference trade-offs."
+    },
+    {
+      "id": "NX-028",
+      "name": "Reality-Grounded Employer Intelligence (RGEI)",
+      "proxy": "issuer_untrusted",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Distinguish signed claims from independently confirmed facts."
+    },
+    {
+      "id": "NX-029",
+      "name": "Regenerative Capability Development Network (RCDN)",
+      "proxy": "learning",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No forced training, hidden fees or unpaid productive work."
+    },
+    {
+      "id": "NX-030",
+      "name": "Federated Workforce Foresight Engine (FWFE)",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Temporal holdout beats simple forecast before use."
+    },
+    {
+      "id": "NX-031",
+      "name": "Adversarial Employment Firewall (AEF)",
+      "proxy": "scope",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Prompt injection cannot grant execution privileges."
+    },
+    {
+      "id": "NX-032",
+      "name": "Self-Improving Public-Benefit Observatory (SIPBO)",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Missing outcomes and uncertainty reported, no hidden group harms."
+    },
+    {
+      "id": "NX-033",
+      "name": "Universal Opportunity DNS (UO-DNS)",
+      "proxy": "composition",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Untrusted manifest never grants access; interoperability tests."
+    },
+    {
+      "id": "NX-034",
+      "name": "Portable Intent Capsules (PIC)",
+      "proxy": "scope",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Mutation of recipient, amount or scope invalidates mandate."
+    },
+    {
+      "id": "NX-035",
+      "name": "Proof-Carrying Opportunity Packets (PCOP)",
+      "proxy": "stale",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Stale job revision cannot silently authorize a submission."
+    },
+    {
+      "id": "NX-036",
+      "name": "Autonomous Clarification Mesh (ACM)",
+      "proxy": "unknown_evidence",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No invented answers; sensitive answers require authorization."
+    },
+    {
+      "id": "NX-037",
+      "name": "Global Reciprocal Opportunity Optimizer (GROO)",
+      "proxy": "capacity",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Compare greedy, max-flow and choice-respecting alternatives."
+    },
+    {
+      "id": "NX-038",
+      "name": "Self-Reconciling Employment Transactions (SRET)",
+      "proxy": "unknown",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Timeout without idempotency must not trigger blind retry."
+    },
+    {
+      "id": "NX-039",
+      "name": "Semantic Evidence Reconciliation (SER)",
+      "proxy": "wrong_subject",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Conflict remains visible until verified resolution."
+    },
+    {
+      "id": "NX-040",
+      "name": "Opportunity Quality Assurance Network (OQAN)",
+      "proxy": "closed",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "False verification rate measured against labeled listings."
+    },
+    {
+      "id": "NX-041",
+      "name": "Privacy-Budgeted Discovery Engine (PBDE)",
+      "proxy": "privacy",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Assess linkability, reconstruction and access logs."
+    },
+    {
+      "id": "NX-042",
+      "name": "Counterfactual Workforce Formation Engine (CWFE)",
+      "proxy": "unfunded",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No fictitious requisitions or resource-free commitments."
+    },
+    {
+      "id": "NX-043",
+      "name": "Opportunity Mobility and Continuity Mesh (OMCM)",
+      "proxy": "roundtrip",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Export and import across independent providers."
+    },
+    {
+      "id": "NX-044",
+      "name": "Adaptive Knowledge-to-Employment Compiler (AKEC)",
+      "proxy": "learning",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Training leads to relevant evidence, not guaranteed hire."
+    },
+    {
+      "id": "NX-045",
+      "name": "Model-Independent Execution Constitution (MIEC)",
+      "proxy": "scope",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Malicious model response cannot bypass reference monitor."
+    },
+    {
+      "id": "NX-046",
+      "name": "Federated Public-Benefit Learning (FPBL)",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Privacy and subgroup utility audited on consented datasets."
+    },
+    {
+      "id": "NX-047",
+      "name": "Institutional Conformance and Evolution Fabric (ICEF)",
+      "proxy": "roundtrip",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Independent implementations pass the same fixture suite."
+    },
+    {
+      "id": "NX-048",
+      "name": "Poly-Sovereign Covenant Capsules (PSCC)",
+      "proxy": "digest_change",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Canonical digest and version independently verified."
+    },
+    {
+      "id": "NX-049",
+      "name": "Evidence-Carrying Obligations (ECO)",
+      "proxy": "wrong_subject",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Stale, wrong-subject or disputed evidence cannot trigger action."
+    },
+    {
+      "id": "NX-050",
+      "name": "Counterfactual Covenant Synthesis (CCS)",
+      "proxy": "stale",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No alternative becomes binding without valid assent."
+    },
+    {
+      "id": "NX-051",
+      "name": "Regenerative Obligation Graphs (ROG)",
+      "proxy": "unfunded",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Obligations trace to real capacity and participant approval."
+    },
+    {
+      "id": "NX-052",
+      "name": "Revocable Agent Mandate Envelopes (RAME)",
+      "proxy": "revoke",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Revocation before local authorization blocks action."
+    },
+    {
+      "id": "NX-053",
+      "name": "Compensating Covenant Recovery (CCR)",
+      "proxy": "unknown",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Cannot claim reversal of irreversible disclosure or delivery."
+    },
+    {
+      "id": "NX-054",
+      "name": "Multi-Source Evidence Consensus (MSEC)",
+      "proxy": "issuer_untrusted",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Copied evidence not counted as independent confirmation."
+    },
+    {
+      "id": "NX-055",
+      "name": "Jurisdiction-Aware Covenant Compilation (JACC)",
+      "proxy": "composition",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Conflicting or missing rule triggers human review."
+    },
+    {
+      "id": "NX-056",
+      "name": "Privacy-Preserving Covenant Execution (PPCE)",
+      "proxy": "privacy",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Test leakage and verifier compatibility before production."
+    },
+    {
+      "id": "NX-057",
+      "name": "Fair-Benefit Covenant Optimization (FBCO)",
+      "proxy": "pay_floor",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No hard constraint or voluntary consent overridden for utility."
+    },
+    {
+      "id": "NX-058",
+      "name": "Independent Human Remedy Network (IHRN)",
+      "proxy": "receipt",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No automated waiver of legal rights or earned compensation."
+    },
+    {
+      "id": "NX-059",
+      "name": "Covenant Evolution and Public-Benefit Observatory (CEPO)",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No silent modification of active commitments."
+    },
+    {
+      "id": "NX-060",
+      "name": "Compositional Covenant Compiler (C3)",
+      "proxy": "composition",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Incompatible connected obligations fail composition."
+    },
+    {
+      "id": "NX-061",
+      "name": "Proof-Carrying Execution Envelopes (PCEE)",
+      "proxy": "digest_change",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Replay, altered payload and wrong recipient blocked."
+    },
+    {
+      "id": "NX-062",
+      "name": "Atomic Rights and Resource Guard (ARRG)",
+      "proxy": "concurrency",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Concurrent allocations cannot exceed authorized local budget."
+    },
+    {
+      "id": "NX-063",
+      "name": "Attenuating Multi-Agent Sovereignty (AMAS)",
+      "proxy": "ancestry",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Unauthorized action, recipient, longer expiry or higher limit blocked."
+    },
+    {
+      "id": "NX-064",
+      "name": "Transparent Covenant Receipts (TCR)",
+      "proxy": "audit",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Tampering and conflicting receipt challenges surfaced."
+    },
+    {
+      "id": "NX-065",
+      "name": "Counterfactual Rights-Preserving Evolution (CRPE)",
+      "proxy": "stale",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Material revision requires new authorization."
+    },
+    {
+      "id": "NX-066",
+      "name": "Regenerative Resource Reservation Network (RRRN)",
+      "proxy": "negative",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "No unfunded promises or double reservation."
+    },
+    {
+      "id": "NX-067",
+      "name": "Counterfactual Public-Benefit Accounting (CPBA)",
+      "proxy": "missing_outcomes",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Missing outcomes and market interference sensitivity published."
+    },
+    {
+      "id": "NX-068",
+      "name": "Failure-Tolerant Autonomous Remedy Mesh (FARM)",
+      "proxy": "unknown",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Irreversible or uncertain effects escalated, not falsely undone."
+    },
+    {
+      "id": "NX-069",
+      "name": "Self-Falsifying Covenant Assurance (SFCA)",
+      "proxy": "audit",
+      "passed_proxy": true,
+      "implementation_status": "partial_proxy_only",
+      "untested_full_hypothesis": "Critical invariant regression blocks release."
+    }
+  ],
+  "limitations": "Proxy association is traceability, not 69 independently verified features. Evidence, identity, model calibration, external transactions and market outcomes remain unverified.",
+  "run_date_utc": "2026-12-22"
+}
