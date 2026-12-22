@@ -33,3 +33,6 @@ advance until independently validated evidence is available.
   normalized synthetic metadata only; no source trust or service eligibility determination.
 - [2026-12-21: ordinal blocking-pair audit](daily/2026-12-21.md) —
   independent finite witnesses for weak, strong and super stability; no decision or action.
+- [2026-12-22: typed terminal disclosure inventory](daily/2026-12-22.md) —
+  bounded synthetic audit of unexpected, absent and mismatched claims, including
+  explicitly listed fixed metadata; no wallet, authorization or transmission.
