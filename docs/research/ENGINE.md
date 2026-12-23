@@ -36,3 +36,6 @@ advance until independently validated evidence is available.
 - [2026-12-22: typed terminal disclosure inventory](daily/2026-12-22.md) —
   bounded synthetic audit of unexpected, absent and mismatched claims, including
   explicitly listed fixed metadata; no wallet, authorization or transmission.
+- [2026-12-23: raw disclosure fixture ambiguity diagnostic](daily/2026-12-23.md) —
+  bounded strict UTF-8 JSON subset, duplicate decoded member rejection and synthetic
+  differential checks; not a credential decoder, conformance or permission check.
