@@ -39,3 +39,6 @@ advance until independently validated evidence is available.
 - [2026-12-23: raw disclosure fixture ambiguity diagnostic](daily/2026-12-23.md) —
   bounded strict UTF-8 JSON subset, duplicate decoded member rejection and synthetic
   differential checks; not a credential decoder, conformance or permission check.
+- [2026-12-24: exact synthetic outcome contrast bounds](daily/2026-12-24.md) —
+  descriptive missing-outcome sensitivity with independently enumerated binary completions;
+  no causal inference, applicant data, employment decision or action.
