@@ -42,3 +42,6 @@ advance until independently validated evidence is available.
 - [2026-12-24: exact synthetic outcome contrast bounds](daily/2026-12-24.md) —
   descriptive missing-outcome sensitivity with independently enumerated binary completions;
   no causal inference, applicant data, employment decision or action.
+- [2026-12-26: synthetic aggregate ambiguity diagnostic](daily/2026-12-26.md) —
+  finite exact transcript consistency and anonymous invariant-slot counts; no
+  reconstructed values, differential privacy guarantee, release decision or action.
