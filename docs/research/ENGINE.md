@@ -48,3 +48,6 @@ advance until independently validated evidence is available.
 - [2026-12-27: synthetic structural capacity bottleneck](daily/2026-12-27.md) —
   exact finite cardinality deficit and minimum bottleneck size, independently
   checked against replicated-slot assignment; no identities, allocation or action.
+- [2026-12-28: synthetic nested capacity uncertainty](daily/2026-12-28.md) —
+  exact conditional coverage bounds and minimum favorable unresolved-path dependence,
+  independently checked; no inference of consent, assignment, or action.
