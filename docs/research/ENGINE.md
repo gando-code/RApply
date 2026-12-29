@@ -51,3 +51,6 @@ advance until independently validated evidence is available.
 - [2026-12-28: synthetic nested capacity uncertainty](daily/2026-12-28.md) —
   exact conditional coverage bounds and minimum favorable unresolved-path dependence,
   independently checked; no inference of consent, assignment, or action.
+- [2026-12-29: explicit correlated capacity worlds](daily/2026-12-29.md) —
+  exact finite common, world-specific and union coverage counts; independently
+  checked counterexamples to union optimism and gap filling; no assignment or action.
