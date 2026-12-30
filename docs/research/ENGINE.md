@@ -54,3 +54,6 @@ advance until independently validated evidence is available.
 - [2026-12-29: explicit correlated capacity worlds](daily/2026-12-29.md) —
   exact finite common, world-specific and union coverage counts; independently
   checked counterexamples to union optimism and gap filling; no assignment or action.
+- [2026-12-30: synthetic observation-partition capacity diagnostic](daily/2026-12-30.md) —
+  exact finite nonanticipating cardinality bounds with supplied observation equivalence
+  classes, checked against enumerated contingent choices; no assignments, inference or action.
