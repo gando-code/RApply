@@ -57,3 +57,6 @@ advance until independently validated evidence is available.
 - [2026-12-30: synthetic observation-partition capacity diagnostic](daily/2026-12-30.md) —
   exact finite nonanticipating cardinality bounds with supplied observation equivalence
   classes, checked against enumerated contingent choices; no assignments, inference or action.
+- [2026-12-31: synthetic overlapping observation-confusion diagnostic](daily/2026-12-31.md) —
+  exact single-step cardinality bounds with a supplied total world-to-observation relation,
+  checked against enumerated contingent choices; no observations, assignments or action.
