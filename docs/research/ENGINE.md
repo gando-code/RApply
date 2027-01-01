@@ -60,3 +60,7 @@ advance until independently validated evidence is available.
 - [2026-12-31: synthetic overlapping observation-confusion diagnostic](daily/2026-12-31.md) —
   exact single-step cardinality bounds with a supplied total world-to-observation relation,
   checked against enumerated contingent choices; no observations, assignments or action.
+- [2027-01-01: synthetic optional shared observation erasure](daily/2027-01-01.md) —
+  exact finite guarantee degradation under a scoped additional unavailable outcome,
+  checked against enumerated feasible assignments; no observed refusal, eligibility,
+  inference, allocation or action.
